@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-tools-tensorflow — tensor shape and model-signature CLI.
 //!
 //! Commands:

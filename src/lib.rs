@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 /// TensorFlow tensor shape and dtype model for SigmaOS ML pipeline bridge.
 
 #[derive(Debug, Clone, PartialEq)]
