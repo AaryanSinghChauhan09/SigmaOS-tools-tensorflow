@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-tensorflow-maintenance
-description: Maintain SigmaOS-tools-tensorflow (system): tools tensorflow component
+description: "Maintain SigmaOS-tools-tensorflow (system): tools tensorflow component"
 ---
 
 # SigmaOS-tools-tensorflow Maintenance & Parity Skill
