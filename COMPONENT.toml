@@ -3,7 +3,7 @@ name = "SigmaOS-tools-tensorflow"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools tensorflow component"
+description = "TensorFlow tensor shape and dtype model for SigmaOS ML pipeline bridge"
 upstream = []
 
 [contract]
