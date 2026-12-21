@@ -7,7 +7,7 @@ description = "TensorFlow tensor shape and dtype model for SigmaOS ML pipeline b
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["tools-tensorflow", "sigmaos-tools-tensorflow"]
 depends_on = []
 
 [maturity]
