@@ -1,6 +1,6 @@
 # SigmaOS-tools-tensorflow
 
-- **Description:** tools tensorflow component
+- **Description:** TensorFlow tensor shape and dtype model for SigmaOS ML pipeline bridge
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~260 non-empty LOC
 - **Tests:** `tests/` present
