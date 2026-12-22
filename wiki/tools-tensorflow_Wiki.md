@@ -4,7 +4,7 @@ tools tensorflow component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `tools-tensorflow`, `sigmaos-tools-tensorflow`
 - **Maturity:** Implemented
 - **Language:** rust
 
