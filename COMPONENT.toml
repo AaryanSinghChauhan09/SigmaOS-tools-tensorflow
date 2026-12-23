@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "TensorFlow tensor shape and dtype model for SigmaOS ML pipeline bridge"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
